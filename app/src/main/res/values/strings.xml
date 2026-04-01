@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">bimbinganKonseling</string>
+    <string-array name="roles">
+        <item>Guru BK</item>
+        <item>Siswa</item>
+    </string-array>
+</resources>
